@@ -2,8 +2,23 @@ Na podstawie https://www.cisco.com/c/en/us/support/docs/security/identity-servic
 
 #1 Enable CDP/LLDP
 #2 Configuration on Switch
-```!```
-```device-sensor filter-list cdp list cdp-list```
+
+#3 
+ruch ze switchy po udp-21730 do ise 
+device-sensor accounting
+device-sensor notify all-changes
+destination-ports sensor-exporter 21730
+
+
+
+
+
+
+
+
+
+
+device-sensor filter-list cdp list cdp-list```
  ```tlv name device-name```
  ```tlv name platform-type```
 ```!```
