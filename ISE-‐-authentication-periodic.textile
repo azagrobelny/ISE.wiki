@@ -1,4 +1,4 @@
-##1 Konfiguracja portu
+#1 Konfiguracja portu
 interface GigabitEthernet1/0/22
 ...
 authentication periodic
