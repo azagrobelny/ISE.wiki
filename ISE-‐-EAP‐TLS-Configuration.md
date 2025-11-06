@@ -8,7 +8,7 @@
 <img width="1222" height="61" alt="obraz" src="https://github.com/user-attachments/assets/e4e38805-143a-4e69-9a35-36cf09c02f6a" />
 
 2. Allowed Protocols Services
-<img width="627" height="436" alt="obraz" src="https://github.com/user-attachments/assets/13d71110-9bef-4d1f-a89c-642720f687c1" />
+<img width="481" height="348" alt="obraz" src="https://github.com/user-attachments/assets/71589657-2abe-488b-969e-fe807cc9a552" />
 
 3. Certificate Authentication Profile
 <img width="824" height="385" alt="obraz" src="https://github.com/user-attachments/assets/cab9f73e-e0a3-48b8-8f94-d95771c1e26b" />
